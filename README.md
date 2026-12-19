@@ -14,7 +14,7 @@ Built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS v4**, feat
 
 ---
 
-## Table of Contents
+#### Table of Contents
 
 - [Overview](#overview)
 - [Key Features](#key-features)
