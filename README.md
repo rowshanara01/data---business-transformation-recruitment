@@ -80,7 +80,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 
 ---
 
-## Pages & Navigation Structure
+#### Pages & Navigation Structure
 
 Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable and supporting browser back/forward navigation.
 
