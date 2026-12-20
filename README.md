@@ -100,7 +100,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 
 #### AI-Era Skills & Services Highlighted ####
 
-#### Core Skill Pillars
+#### Core Skill Pillars ####
 
 | Pillar | Key Technologies & Capabilities |
 | :--- | :--- |
