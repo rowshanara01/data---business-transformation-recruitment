@@ -43,7 +43,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 
 ---
 
-#### Key Features
+#### Key Features ####
 
 1. **Crystal-Clear Adaptive Glass Header**
    - Floating rounded glass panel with crisp specular borders, subtle optical blur (`backdrop-blur`), and gradient sheen.
