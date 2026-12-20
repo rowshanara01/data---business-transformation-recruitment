@@ -122,7 +122,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 
 All design tokens are declared in `src/index.css` using Tailwind CSS v4 `@theme` variables.
 
-### Color Palette
+#### Color Palette
 
 | Token | Hex | Usage |
 | :--- | :--- | :--- |
