@@ -98,7 +98,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 
 ---
 
-#### AI-Era Skills & Services Highlighted
+#### AI-Era Skills & Services Highlighted ####
 
 #### Core Skill Pillars
 
