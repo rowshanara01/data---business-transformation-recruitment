@@ -109,7 +109,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 | **03. Workflow Automation** | n8n, Make & Webhook Workflows, Custom AI Copilots, Structured PDF & OCR Parsing, Google Workspace & CRM Bots, Function & Tool Calling, Human-in-the-Loop Approval UI |
 | **04. Cloud & Data Platforms** | PostgreSQL, pgvector & Pinecone, Python & FastAPI, Firebase / Firestore, Docker & Cloud Run, GitHub Actions CI/CD, Auth, RBAC & PII Redaction |
 
-#### High-Demand Services
+#### High-Demand Services ####
 
 1. **Custom AI Copilots & Enterprise RAG** — Private, citation-backed assistants over company SOPs, PDFs, and databases with guardrails and access control.
 2. **Autonomous Workflow & Lead Automation** — Structured extraction, CRM enrichment, webhook bridges, and human-in-the-loop review queues.
