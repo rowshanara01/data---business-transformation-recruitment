@@ -1,6 +1,6 @@
 #### Rowshanara — AI Systems & Full-Stack Portfolio ####
 
-A modern, responsive portfolio and consultancy website for **** Rowshanara Akhter ****, crafted to showcase high-demand **** AI-era engineering skills ****, automation services ****, **measurable project case studies**, and **recruiter fast-track hiring flows**.
+A modern, responsive portfolio and consultancy website for **** Rowshanara Akhter ****, crafted to showcase high-demand **** AI-era engineering skills ****, automation services ****, **** measurable project case studies**, and **recruiter fast-track hiring flows**.
 
 Built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS v4**, featuring an adaptive **crystal-clear glassmorphism navigation header**, dedicated hash-routed pages for every *- section, accessible UI patterns, and custom inclusive photography.
 
