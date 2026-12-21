@@ -38,7 +38,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 
 - **** Clear Recruiter Snapshot: **** Target roles, AI-era stack, full-stack strengths, and immediate availability visible above the fold.
 - **** Dual Audience Framing:** ** Switch seamlessly between **Recruiters & Teams** and **Clients & Founders** across the homepage and contact flows.
-- **Proof Before Promises:** Six filterable case studies showing the business challenge, technical architecture, measurable impact, and exact tech stack.
+- **** Proof Before Promises:** Six filterable case studies showing the business challenge, technical architecture, measurable impact, and exact tech stack.
 - **Frictionless Conversion:** Direct **`Hire Me`** CTA in the floating glass header, quick resume/interview request modals, and validated inquiry forms.
 
 ---
