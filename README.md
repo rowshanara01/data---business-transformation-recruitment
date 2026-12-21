@@ -9,7 +9,7 @@ Built with **** React 19 ****, **** TypeScript ****, **** Vite ****, and **Tailw
 #### Live Preview & Contact ####
 
 - **Live App: **** [Rowshanara Portfolio](https://ais-pre-5dm5sq3q7hkorqjjhdpty5-706070298737.asia-southeast1.run.app)
-- **Email:** `rowshanaraakhter9@gmail.com`
+- **** Email:** `rowshanaraakhter9@gmail.com`
 - **Availability: **** Immediate · Full-Time Roles, Contract Sprints & Remote / Hybrid Teams
 
 ---
