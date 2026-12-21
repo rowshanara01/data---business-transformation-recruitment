@@ -37,7 +37,7 @@ Built with **** React 19 ****, **** TypeScript ****, **** Vite ****, and **** Ta
 In the AI era, recruiters, engineering managers, and business clients look for engineers who can move beyond basic prompt demos and deliver **** reliable, secure, production-ready systems**. This portfolio is structured around that exact hiring goal:
 
 - **** Clear Recruiter Snapshot:** Target roles, AI-era stack, full-stack strengths, and immediate availability visible above the fold.
-- **** Dual Audience Framing:** Switch seamlessly between **Recruiters & Teams** and **Clients & Founders** across the homepage and contact flows.
+- **** Dual Audience Framing:** ** Switch seamlessly between **Recruiters & Teams** and **Clients & Founders** across the homepage and contact flows.
 - **Proof Before Promises:** Six filterable case studies showing the business challenge, technical architecture, measurable impact, and exact tech stack.
 - **Frictionless Conversion:** Direct **`Hire Me`** CTA in the floating glass header, quick resume/interview request modals, and validated inquiry forms.
 
