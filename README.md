@@ -46,7 +46,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 
 #### Key Features ####
 
-1. **** Crystal-Clear Adaptive Glass Header**
+1. **** Crystal-Clear Adaptive Glass Header ****
    - Floating rounded glass panel with crisp specular borders, subtle optical blur (`backdrop-blur`), and gradient sheen.
    - Automatically detects scroll position over the dark hero vs. light content sections, adapting text contrast, border opacity, and glass tint dynamically.
    - Clean three-zone layout: brand icon + **** Rowshanara** wordmark on the left, concise single-line navigation in the center, and ****`Hire Me`** ** action on the right.
