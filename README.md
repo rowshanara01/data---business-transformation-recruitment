@@ -71,7 +71,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - Filterable technical playbooks that open in an accessible reader modal (`Escape` to close).
    - Dedicated **Recruiter Fast-Track† **** modal to request a tailored resume PDF or book a 15-minute intro call.
 
-6. **** Validated Contact & Fast-Track Forms**
+6. **** Validated Contact & Fast-Track Forms ****
    - Dedicated forms on the Homepage, Contact page, and Skills page with client-side validation (name, email format, required message/notes) and clear confirmation states.
    - Zero-dependency client-side handling—ready to wire to your preferred email API, CRM webhook, or backend endpoint.
 
