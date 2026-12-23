@@ -75,7 +75,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - Dedicated forms on the Homepage, Contact page, and Skills page with client-side validation (name, email format, required message/notes) and clear confirmation states.
    - Zero-dependency client-side handling—ready to wire to your preferred email API, CRM webhook, or backend endpoint.
 
-7. **Resilient Visual Assets**
+7. **** Resilient Visual Assets**
    - Custom editorial photography wrapped in `EditorialImage`, featuring styled typographic fallbacks so no broken image frame can ever appear.
    - Production Vite build hook copies `src/assets` into `dist/src/assets` automatically so root-relative asset paths resolve reliably after building.
 
