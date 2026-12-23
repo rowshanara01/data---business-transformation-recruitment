@@ -66,7 +66,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - Filterable portfolio cards (*All Work*, *AI & Automation*, *Full-Stack Apps*) highlighting problem statements, engineered solutions, quantified outcomes, and stacks.
    - Engineering leader and client testimonials positioned directly alongside project proof.
 
-5. **Architecture Walkthroughs & Technical Playbooks**
+5. **** Architecture Walkthroughs & Technical Playbooks**
    - Interactive briefing player with play/pause controls, timeline scrubbing, and topic switching across three technical deep-dives (Production RAG, AI Workflow Agents with Human Approval, Full-Stack React/TS Craft).
    - Filterable technical playbooks that open in an accessible reader modal (`Escape` to close).
    - Dedicated **Recruiter Fast-Track** modal to request a tailored resume PDF or book a 15-minute intro call.
