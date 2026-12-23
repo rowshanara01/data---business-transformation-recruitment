@@ -62,7 +62,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - **** Filterable Skills Matrix:** Filter verified capabilities across **** AI & LLM Systems ****, *Full-Stack Engineering*, *Workflow Automation*, and *Cloud & Data Platforms*.
    - **** Service Blueprints:** Interactive master-detail view on the Services page breaking down deliverables for four high-demand AI-era offerings.
 
-4. **** Delivered Case Studies & Endorsements**
+4. **** Delivered Case Studies & Endorsements ****
    - Filterable portfolio cards (*All Work*, *AI & Automation*, *Full-Stack Apps*) highlighting problem statements, engineered solutions, quantified outcomes, and stacks.
    - Engineering leader and client testimonials positioned directly alongside project proof.
 
