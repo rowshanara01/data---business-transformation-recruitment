@@ -49,7 +49,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 1. **** Crystal-Clear Adaptive Glass Header ****
    - Floating rounded glass panel with crisp specular borders, subtle optical blur (`backdrop-blur`), and gradient sheen.
    - Automatically detects scroll position over the dark hero vs. light content sections, adapting text contrast, border opacity, and glass tint dynamically.
-   - Clean three-zone layout: brand icon + **** Rowshanarab **** wordmark on the left, concise single-line navigation in the center, and ****`Hire Me`**** action on the right.
+   - Clean three-zone layout: brand icon + **** Rowshanarab **** wordmark on the left, concise single-line navigation in the center, and ****` Hire Me` **** action on the right.
    - Responsive mobile navigation drawer with `Escape` key dismissal.
 
 2. **** Animated Hero & Recruiter Proof Strip**
