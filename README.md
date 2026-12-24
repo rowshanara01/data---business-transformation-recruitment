@@ -86,8 +86,8 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable and supporting browser back/forward navigation.
 
 | Navigation Label | Hash Route | Component | Purpose |
-| :--- | :--- | :--- | :--- |
-| **** Rowshanara** (Home) | `#home` | `App.tsx` (Full landing sections) | Complete overview: Hero, expectations, skills, services, case studies, profile, walkthroughs, playbooks, and contact form. |
+| :--- | :--- | :--** | :--- |
+| **** Rowshanara.** (Home) | `#home` | `App.tsx` (Full landing sections) | Complete overview: Hero, expectations, skills, services, case studies, profile, walkthroughs, playbooks, and contact form. |
 | **** About** | `#about` | `src/pages/AboutPage.tsx` | Candidate profile, target roles, availability, portrait, engineering principles, and endorsements. |
 | **Services** | `#services` | `src/pages/ServicesPage.tsx` | Interactive blueprints for high-demand AI-era services, client delivery guarantees, and underlying capabilities. |
 | **Skills** | `#skills` | `src/pages/SkillsPage.tsx` | Filterable technical skills matrix with outcomes plus a recruiter fast-track resume & interview request form. |
