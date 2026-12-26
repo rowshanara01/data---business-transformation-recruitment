@@ -144,7 +144,7 @@ Google Fonts are loaded in `index.html`.
 
 ---
 
-## Tech Stack
+#### Tech Stack
 
 - **Framework:** React `^19.0.1` & React DOM `^19.0.1`
 - **Language:** TypeScript `^7.0.2`
