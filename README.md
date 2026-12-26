@@ -107,8 +107,8 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 | :--- | :--- |
 | **** 01. AI & LLM Systems** | Gemini & OpenAI SDKs, MCP (Model Context Protocol), LangGraph & AI Agents, Hybrid RAG & Reranking, Multimodal (Vision & Audio), LLM Evals & Guardrails |
 | **** 02. Full-Stack Engineering** | React 19 & Next.js, TypeScript, Tailwind CSS, Node.js & Express, REST, GraphQL & Streaming SSE, Playwright & Vitest |
-| **** 03. Workflow Automation** | n8n, Make & Webhook Workflows, Custom AI Copilots, Structured PDF & OCR Parsing, Google Workspace & CRM Bots, Function & Tool Calling, Human-in-the-Loop Approval UI |
-| **04. Cloud & Data Platforms** | PostgreSQL, pgvector & Pinecone, Python & FastAPI, Firebase / Firestore, Docker & Cloud Run, GitHub Actions CI/CD, Auth, RBAC & PII Redaction |
+| **** 03. Workflow Automation** | n8n, Make & Webhook Workflows, Custom AI Copilots, Structured PDF & OCR Parsing, Google Workspace & CRM Bots, Function & Tool Calling, Human-in-the-        Loop Approval UI |
+| **** 04. Cloud & Data Platforms** | PostgreSQL, pgvector & Pinecone, Python & FastAPI, Firebase / Firestore, Docker & Cloud Run, GitHub Actions CI/CD, Auth, RBAC & PII Redaction |
 
 #### High-Demand Services ####
 
