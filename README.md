@@ -69,7 +69,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 5. **** Architecture Walkthroughs & Technical Playbooks**
    - Interactive briefing player with play/pause controls, timeline scrubbing, and topic switching across three technical deep-dives (Production RAG, AI Workflow Agents with Human             Approval, Full-Stack React/TS Craft).
    - Filterable technical playbooks that open in an accessible reader modal (`Escape` to close).
-   - Dedicated **Recruiter Fast-Track† **** modal to request a tailored resume PDF or book a 15-minute intro call.
+   - Dedicated **** Recruiter Fast-Track† **** modal to request a tailored resume PDF or book a 15-minute intro call.
 
 6. **** Validated Contact & Fast-Track Forms ****
    - Dedicated forms on the Homepage, Contact page, and Skills page with client-side validation (name, email format, required message/notes) and clear confirmation states.
