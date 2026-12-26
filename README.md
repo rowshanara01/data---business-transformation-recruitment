@@ -67,7 +67,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - Engineering leader and client testimonials positioned directly alongside project proof.
 
 5. **** Architecture Walkthroughs & Technical Playbooks**
-   - Interactive briefing player with play/pause controls, timeline scrubbing, and topic switching across three technical deep-dives (Production RAG, AI Workflow Agents with Human Approval, Full-Stack React/TS Craft).
+   - Interactive briefing player with play/pause controls, timeline scrubbing, and topic switching across three technical deep-dives (Production RAG, AI Workflow Agents with Human             Approval, Full-Stack React/TS Craft).
    - Filterable technical playbooks that open in an accessible reader modal (`Escape` to close).
    - Dedicated **Recruiter Fast-Track† **** modal to request a tailored resume PDF or book a 15-minute intro call.
 
@@ -87,7 +87,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 
 | Navigation Label | Hash Route | Component | Purpose |
 | :--- | :--- | :--** | :--- |
-| **** Rowshanara.** (Home) | `#home` | `App.tsx` (Full landing sections) | Complete overview: Hero, expectations, skills, services, case studies, profile, walkthroughs, playbooks, and contact form. |
+| **** Rowshanara.** (Home) | `#home` | `App.tsx` (Full landing sections) | Complete overview: Hero, expectations, skills, services, case studies, profile, walkthroughs, playbooks, and        contact form. |
 | **** About** | `#about` | `src/pages/AboutPage.tsx` | Candidate profile, target roles, availability, portrait, engineering principles, and endorsements. |
 | **** Services** | `#services` | `src/pages/ServicesPage.tsx` | Interactive blueprints for high-demand AI-era services, client delivery guarantees, and underlying capabilities. |
 | **** Skills** | `#skills` | `src/pages/SkillsPage.tsx` | Filterable technical skills matrix with outcomes plus a recruiter fast-track resume & interview request form. |
@@ -112,7 +112,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 
 #### High-Demand Services ####
 
-1. **Custom AI Copilots & Enterprise RAG** — Private, citation-backed assistants over company SOPs, PDFs, and databases with guardrails and access control.
+1. **** Custom AI Copilots & Enterprise RAG** — Private, citation-backed assistants over company SOPs, PDFs, and databases with guardrails and access control.
 2. **Autonomous Workflow & Lead Automation** — Structured extraction, CRM enrichment, webhook bridges, and human-in-the-loop review queues.
 3. **AI-First SaaS & MVP Product Engineering** — End-to-end TypeScript/React frontends, secure server-side AI proxy routes, testing, and cloud deployment.
 4. **Legacy Web Modernisation & AI Readiness** — Performance upgrades, strict TypeScript migration, unified API layers, and team handover documentation.
