@@ -113,7 +113,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 #### High-Demand Services ####
 
 1. **** Custom AI Copilots & Enterprise RAG** — Private, citation-backed assistants over company SOPs, PDFs, and databases with guardrails and access control. ****
-2. **** Autonomous Workflow & Lead Automation** — Structured extraction, CRM enrichment, webhook bridges, and human-in-the-loop review queues.
+2. **** Autonomous Workflow & Lead Automation** — Structured extraction, CRM enrichment, webhook bridges, and human-in-the-loop review queues. ****
 3. **** AI-First SaaS & MVP Product Engineering** — End-to-end TypeScript/React frontends, secure server-side AI proxy routes, testing, and cloud deployment.
 4. **** Legacy Web Modernisation & AI Readiness** — Performance upgrades, strict TypeScript migration, unified API layers, and team handover documentation.
 
