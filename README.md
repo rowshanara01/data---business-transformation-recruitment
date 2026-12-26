@@ -59,7 +59,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 
 3. **** Interactive Skills & AI Services Explorer**
    - **** Audience Toggle: **** Switches expectations between **** Recruiters & Teams* and *Clients & Founders*.
-   - **** Filterable Skills Matrix: **** Filter verified capabilities across **** AI & LLM Systems ****, **** Full-Stack Engineering ****, **** Workflow Automation*, and **** Cloud & Data Platforms*.
+   - **** Filterable Skills Matrix: **** Filter verified capabilities across **** AI & LLM Systems ****, **** Full-Stack Engineering ****, **** Workflow Automation*, and **** Cloud &             Data Platforms*.
    - **** Service Blueprints:** Interactive master-detail view on the Services page breaking down deliverables for four high-demand AI-era offerings.
 
 4. **** Delivered Case Studies & Endorsements ****
@@ -92,7 +92,7 @@ Client-side hash routing is managed inside `src/App.tsx`, keeping URLs shareable
 | **** Services** | `#services` | `src/pages/ServicesPage.tsx` | Interactive blueprints for high-demand AI-era services, client delivery guarantees, and underlying capabilities. |
 | **** Skills** | `#skills` | `src/pages/SkillsPage.tsx` | Filterable technical skills matrix with outcomes plus a recruiter fast-track resume & interview request form. |
 | **** Projects** | `#projects` | `src/pages/ProjectsPage.tsx` | Filterable AI and full-stack case studies with problem/solution breakdowns and quantified metrics. |
-| **Playbooks** | `#playbooks` | `src/pages/LearningPage.tsx` | Audio architecture walkthrough player, filterable technical guides, and article reader modal. |
+| **** Playbooks** | `#playbooks` | `src/pages/LearningPage.tsx` | Audio architecture walkthrough player, filterable technical guides, and article reader modal. |
 | **** Hire Me** | `#contact` | `src/pages/ContactPage.tsx` | Direct interview scheduling and client AI project proposal form with pathway switching. |
 
 > **Legacy Route Redirects:** Previous hash URLs (`#seeking` → `#skills`, `#peak` → `#projects`, `#contractor-hub` → `#services`, `#learning` → `#playbooks`) are gracefully mapped in `src/App.tsx` so older links continue to work.
