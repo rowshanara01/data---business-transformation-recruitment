@@ -58,7 +58,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - Dual pill-outlined CTAs ( **** Hire Me / Schedule Interview **** and **** Explore AI Skills & Services ****) plus a 4-column unboxed proof strip.
 
 3. **** Interactive Skills & AI Services Explorer ****
-   - **** Audience Toggle: **** Switches expectations between **** Recruiters & Teams* and *Clients & Founders ****.
+   - **** Audience Toggle: **** Switches expectations between **** Recruiters & Teams* and **** Clients & Founders ****.
    - **** Filterable Skills Matrix: **** Filter verified capabilities across **** AI & LLM Systems ****, **** Full-Stack Engineering ****, **** Workflow Automation*, and **** Cloud &             Data Platforms ****.
    - **** Service Blueprints: **** Interactive master-detail view on the Services page breaking down deliverables for four high-demand AI-era offerings.
 
