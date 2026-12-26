@@ -131,7 +131,7 @@ All design tokens are declared in `src/index.css` using Tailwind CSS v4 `@theme`
 | **** Coral** (`--color-coral`) | `#FF6930` | Primary focal accent, CTAs, active tabs, editorial indexes, and highlight banners |
 | **** Plum** (`--color-plum`) | `#D9ABFF` | Secondary accent for candidate/recruiter kickers, dark-section links, and outlined actions |
 | **** Charcoal** (`--color-charcoal`) | `#282828` | Body copy on light backgrounds |
-| **Mist** (`--color-mist`) | `#F5F5F5` | Subtle alternating light surface and card background |
+| **** Mist** (`--color-mist`) | `#F5F5F5` | Subtle alternating light surface and card background |
 | **White** | `#FFFFFF` | Primary light canvas and dark-section typography |
 
 ### Typography
