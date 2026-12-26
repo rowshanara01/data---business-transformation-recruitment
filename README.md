@@ -136,7 +136,7 @@ All design tokens are declared in `src/index.css` using Tailwind CSS v4 `@theme`
 
 ### Typography
 
-- **Display (`--font-display`):** `Poppins` (Hero headlines and brand wordmark)
+- **** Display (`--font-display`):** `Poppins` (Hero headlines and brand wordmark)
 - **Body & Headings (`--font-sans`):** `Lexend` (Readable prose, section headings, navigation)
 - **Technical & Data (`--font-mono`):** `JetBrains Mono` (Tech stacks, indices, timestamps, and metrics with `tabular-nums`)
 
