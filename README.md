@@ -64,7 +64,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
 
 4. **** Delivered Case Studies & Endorsements ****
    -**** Filterable portfolio cards (*All Work **** AI & Automation*, *Full-Stack Apps*) highlighting problem statements, engineered solutions, quantified outcomes, and stacks.
-   - Engineering leader and client testimonials positioned directly alongside project proof.
+   -**** Engineering leader and client testimonials positioned directly alongside project proof.
 
 5. **** Architecture Walkthroughs & Technical Playbooks ****
    - Interactive briefing player with play/pause controls, timeline scrubbing, and topic switching across three technical deep-dives (Production RAG, AI Workflow Agents with Human             Approval, Full-Stack React/TS Craft).
