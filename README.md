@@ -53,7 +53,7 @@ In the AI era, recruiters, engineering managers, and business clients look for e
    - ****  Responsive mobile navigation drawer with `Escape` key dismissal.
 
 2. **** Animated Hero & Recruiter Proof Strip ****
-   -**** Full-bleed studio backdrop behind a vertical midnight-blue gradient overlay that keeps the top area bright enough for realistic glass refraction.
+   -**** Full-bleed studio backdrop behind a vertical midnight-blue gradient overlay that keeps the top area bright enough for realistic glass refraction. ****
    - **** Rotating typed headle roles: **** AI Systems Engineer **** Full-Stack Developer ****, and *Workflow Automator*.
    - Dual pill-outlined CTAs ( **** Hire Me / Schedule Interview **** and **** Explore AI Skills & Services ****) plus a 4-column unboxed proof strip.
 
